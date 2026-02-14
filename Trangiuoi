@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Anh có ghét em Trang không?</title>
+
+<style>
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #ffe6f0;
+    margin-top: 120px;
+}
+
+h1 {
+    color: #ff3399;
+    font-size: 38px;
+}
+
+.btn {
+    padding: 15px 30px;
+    font-size: 20px;
+    margin: 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+#yes {
+    background-color: #ff3399;
+    color: white;
+}
+
+#no {
+    background-color: #cccccc;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Anh có ghét em Trang không?</h1>
+
+<button id="yes" class="btn">Có</button>
+<button id="no" class="btn">Không</button>
+
+<script>
+let yesBtn = document.getElementById("yes");
+let noBtn = document.getElementById("no");
+let size = 20;
+
+noBtn.addEventListener("mouseover", function() {
+    // làm nút Có to dần
+    size += 8;
+    yesBtn.style.fontSize = size + "px";
+    yesBtn.style.padding = (size/2) + "px " + size + "px";
+
+    // làm nút Không chạy
+    noBtn.style.position = "absolute";
+    noBtn.style.left = Math.random() * (window.innerWidth - 100) + "px";
+    noBtn.style.top = Math.random() * (window.innerHeight - 50) + "px";
+});
+</script>
+
+</body>
+</html>
